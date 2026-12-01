@@ -1,0 +1,27 @@
+// Finds, part 1 of 4: Precambrian. type is event, origin, taxon, range or extinction; age (and end) in millions of years ago.
+
+const E = [
+  { id: 'earth', name: 'Earth forms', age: 4567, type: 'event',
+    desc: 'The oldest solids in the solar system date to 4.567 billion years ago, and Earth grows from colliding planetesimals within the next few tens of millions of years.' },
+  { id: 'moon', name: 'Moon-forming impact', age: 4510, approx: true, type: 'event',
+    desc: 'A Mars-sized body, often called Theia, strikes the young Earth. The debris thrown into orbit gathers into the Moon.' },
+  { id: 'zircon', name: 'Oldest known mineral', age: 4404, type: 'event',
+    desc: 'A zircon crystal from the Jack Hills of Western Australia. Zircon takes in uranium but rejects lead when it forms, so all its lead comes from radioactive decay, which makes it a precise clock. Its chemistry suggests continental crust and liquid water already existed.' },
+  { id: 'acasta', name: 'Oldest dated rock', age: 4031, type: 'event',
+    desc: 'The Acasta Gneiss in northern Canada. Its age is used as the base of the Archean on the chart.' },
+  { id: 'stromatolites', name: 'Oldest accepted fossils', age: 3480, approx: true, type: 'origin',
+    desc: 'Stromatolites in the Dresser Formation, Pilbara, Western Australia: mounds built by microbial mats. Older claims, at 3.7 and even 4.1 billion years, are still debated.' },
+  { id: 'goe', name: 'Great Oxidation Event', age: 2430, end: 2060, approx: true, type: 'range',
+    desc: 'Oxygen made by cyanobacteria finally accumulates in the atmosphere. It probably wiped out many anaerobic microbes and triggered the Huronian glaciation by removing methane from the air.' },
+  { id: 'eukaryotes', name: 'First undisputed eukaryotes', age: 1650, approx: true, type: 'origin',
+    desc: 'Microfossils of cells with complex internal structure, the group that later includes all animals, plants and fungi.' },
+  { id: 'bangiomorpha', name: 'First sexual reproduction', age: 1047, approx: true, type: 'origin',
+    desc: 'Bangiomorpha, a red alga from Arctic Canada, is the oldest known multicellular organism with sexual reproduction.' },
+  { id: 'snowball', name: 'Snowball Earth', age: 717, end: 635, approx: true, type: 'range',
+    desc: 'The Sturtian (717–660 million years ago) and Marinoan (about 650–635) glaciations, when ice sheets reached the tropics and may have covered almost the whole planet.' },
+  { id: 'ediacara', site: true, name: 'Ediacaran biota appears', age: 574, approx: true, type: 'event',
+    desc: 'The first large, complex organisms, preserved at Mistaken Point in Newfoundland: frond-like rangeomorphs living on the deep sea floor. They absorbed food from the water or grazed microbial mats, and had no eyes, mouths or brains.',
+    talk: 'You asked whether the "garden of Ediacara" came before brains, in the Devonian. It is about 150 million years before the Devonian, before even the Cambrian.' },
+  { id: 'dickinsonia', name: 'Dickinsonia', age: 558, end: 550, approx: true, type: 'taxon',
+    desc: 'A flat, oval creature up to 1.4 metres across, found in Australia and Russia. Cholesterol molecules preserved in its fossils showed in 2018 that it was an animal.' },
+];

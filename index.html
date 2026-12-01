@@ -7,7 +7,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/panels.css">
+<link rel="stylesheet" href="css/climate-quiz.css">
+<link rel="stylesheet" href="css/graph.css">
 </head>
 <body>
 
@@ -37,6 +40,14 @@
     <div class="row r2" data-layer="r2"><div class="rlabel" data-i18n="r2"></div><div class="track bands" id="t2"></div></div>
     <div class="row r3" data-layer="r3"><div class="rlabel" data-i18n="r3"></div><div class="track bands" id="t3"></div></div>
     <div class="row" data-layer="ev"><div class="rlabel" data-i18n="rEv"></div><div class="track events" id="tev"></div></div>
+    <div class="row" data-layer="ev"><div class="rlabel" data-i18n="rTime"></div>
+      <div class="tslide">
+        <button class="chip" id="tplay" type="button"></button>
+        <input id="trange" type="range" min="0" max="1000" step="1" value="1000">
+        <button class="chip" id="tclear" type="button" hidden></button>
+        <span id="tread" aria-live="polite"></span>
+      </div>
+    </div>
     <div class="row" data-layer="ax"><div class="rlabel" id="unit"></div><div class="track axis" id="tax"></div></div>
     <div class="row" data-layer="clim"><div class="rlabel" data-i18n="rClim"></div><div class="track clim" id="tclim"></div></div>
     <div class="legend" data-layer="legend">
@@ -45,6 +56,9 @@
       <span><i class="lg tx"></i><span data-i18n="lgTaxon"></span></span>
       <span><i class="lg flag x"></i><span data-i18n="lgExt"></span></span>
       <span><i class="lg bar"></i><span data-i18n="lgSpan"></span></span>
+      <span><i class="lg br"></i><span data-i18n="lgBranch"></span></span>
+      <span><i class="lg arr"></i><span data-i18n="lgArrow"></span></span>
+      <span data-i18n="lgTint"></span>
       <span><i class="lg line"></i><span data-i18n="lgLine"></span></span>
       <span data-i18n="lgHatch"></span>
       <span><i class="lg tl1"></i><span data-i18n="lgTemp"></span></span>
@@ -90,6 +104,42 @@
   </div>
 </div>
 
-<script src="app.js"></script>
+<!-- Load order matters: see FILES.md -->
+<script src="data/i18n.js"></script>
+<script src="data/units-eons-eras.js"></script>
+<script src="data/units-periods-precambrian.js"></script>
+<script src="data/units-periods-phanerozoic.js"></script>
+<script src="data/units-epochs.js"></script>
+<script src="data/events-precambrian.js"></script>
+<script src="data/events-paleozoic.js"></script>
+<script src="data/events-mesozoic.js"></script>
+<script src="data/events-cenozoic.js"></script>
+<script src="data/tree.js"></script>
+<script src="data/quiz-statements.js"></script>
+<script src="data/presets.js"></script>
+<script src="data/graph-data.js"></script>
+<script src="data/es/i18n.js"></script>
+<script src="data/es/units-eons-eras.js"></script>
+<script src="data/es/units-periods-precambrian.js"></script>
+<script src="data/es/units-periods-phanerozoic.js"></script>
+<script src="data/es/units-epochs.js"></script>
+<script src="data/es/events-precambrian.js"></script>
+<script src="data/es/events-paleozoic.js"></script>
+<script src="data/es/events-mesozoic.js"></script>
+<script src="data/es/events-cenozoic.js"></script>
+<script src="data/es/tree.js"></script>
+<script src="data/es/quiz-statements.js"></script>
+<script src="data/es/presets.js"></script>
+<script src="data/es/graph-data.js"></script>
+<script src="js/es-merge.js"></script>
+<script src="js/core.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/climate.js"></script>
+<script src="js/search.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/layers.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
